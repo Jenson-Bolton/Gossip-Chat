@@ -1,0 +1,11 @@
+plugins {
+    id "application"
+}
+
+dependencies {
+    implementation project(":network")
+}
+
+application {
+    mainClass = "com.jensonbolton.appcli.Main"
+}

@@ -1,0 +1,2 @@
+rootProject.name = "gossipchat"
+include("network", "app-cli")
